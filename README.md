@@ -1,5 +1,5 @@
 # Lista de imagenes docker con sus tags
-Actualizado: Sat Nov 28 13:37:58 UTC 2026
+Actualizado: Sun Nov 29 13:47:21 UTC 2026
 ## centos
 <details>
 <summary> centos </summary>
@@ -1081,6 +1081,58 @@ mysql:8.4.7-oraclelinux9
 <summary> wordpress </summary>
 
 ```sh
+wordpress:latest
+wordpress:php8.4-fpm
+wordpress:php8.4-apache
+wordpress:php8.4
+wordpress:php8.3-fpm
+wordpress:php8.3-apache
+wordpress:php8.3
+wordpress:php8.2-fpm-alpine
+wordpress:php8.2-fpm
+wordpress:php8.2-apache
+wordpress:php8.2
+wordpress:fpm
+wordpress:apache
+wordpress:7.1.5-php8.4-fpm
+wordpress:7.1.5-php8.4-apache
+wordpress:7.1.5-php8.4
+wordpress:7.1.5-php8.3-fpm
+wordpress:7.1.5-php8.3-apache
+wordpress:7.1.5-php8.3
+wordpress:7.1.5-php8.2-fpm-alpine
+wordpress:7.1.5-php8.2-fpm
+wordpress:7.1.5-php8.2-apache
+wordpress:7.1.5-php8.2
+wordpress:7.1.5-fpm
+wordpress:7.1.5-apache
+wordpress:7.1.5
+wordpress:7.1-php8.4-fpm
+wordpress:7.1-php8.4-apache
+wordpress:7.1-php8.4
+wordpress:7.1-php8.3-fpm
+wordpress:7.1-php8.3-apache
+wordpress:7.1-php8.3
+wordpress:7.1-php8.2-fpm-alpine
+wordpress:7.1-php8.2-fpm
+wordpress:7.1-php8.2-apache
+wordpress:7.1-php8.2
+wordpress:7.1-fpm
+wordpress:7.1-apache
+wordpress:7.1
+wordpress:7-php8.4-fpm
+wordpress:7-php8.4-apache
+wordpress:7-php8.4
+wordpress:7-php8.3-fpm
+wordpress:7-php8.3-apache
+wordpress:7-php8.3
+wordpress:7-php8.2-fpm-alpine
+wordpress:7-php8.2-fpm
+wordpress:7-php8.2-apache
+wordpress:7-php8.2
+wordpress:7-fpm
+wordpress:7-apache
+wordpress:7
 wordpress:php8.6-fpm
 wordpress:php8.6-apache
 wordpress:php8.6
@@ -1129,58 +1181,6 @@ wordpress:beta-php8.5-fpm
 wordpress:beta-php8.5-apache
 wordpress:beta-php8.5
 wordpress:beta-php8.4-fpm
-wordpress:beta-php8.4-apache
-wordpress:beta-php8.4
-wordpress:beta-php8.3-fpm
-wordpress:beta-php8.3-apache
-wordpress:beta-php8.3
-wordpress:beta-php8.2-fpm-alpine
-wordpress:beta-php8.2-fpm
-wordpress:beta-php8.2-apache
-wordpress:beta-php8.2
-wordpress:beta-fpm
-wordpress:beta-apache
-wordpress:beta-7.2-php8.5-fpm
-wordpress:beta-7.2-php8.5-apache
-wordpress:beta-7.2-php8.5
-wordpress:beta-7.2-php8.4-fpm
-wordpress:beta-7.2-php8.4-apache
-wordpress:beta-7.2-php8.4
-wordpress:beta-7.2-php8.3-fpm
-wordpress:beta-7.2-php8.3-apache
-wordpress:beta-7.2-php8.3
-wordpress:beta-7.2-php8.2-fpm-alpine
-wordpress:beta-7.2-php8.2-fpm
-wordpress:beta-7.2-php8.2-apache
-wordpress:beta-7.2-php8.2
-wordpress:beta-7.2-fpm
-wordpress:beta-7.2-apache
-wordpress:beta-7.2-RC3-php8.5-fpm
-wordpress:beta-7.2-RC3-php8.5-apache
-wordpress:beta-7.2-RC3-php8.5
-wordpress:beta-7.2-RC3-php8.4-fpm
-wordpress:beta-7.2-RC3-php8.4-apache
-wordpress:beta-7.2-RC3-php8.4
-wordpress:beta-7.2-RC3-php8.3-fpm
-wordpress:beta-7.2-RC3-php8.3-apache
-wordpress:beta-7.2-RC3-php8.3
-wordpress:beta-7.2-RC3-php8.2-fpm-alpine
-wordpress:beta-7.2-RC3-php8.2-fpm
-wordpress:beta-7.2-RC3-php8.2-apache
-wordpress:beta-7.2-RC3-php8.2
-wordpress:beta-7.2-RC3-fpm
-wordpress:beta-7.2-RC3-apache
-wordpress:beta-7.2-RC3
-wordpress:beta-7.2
-wordpress:beta-7-php8.5-fpm
-wordpress:beta-7-php8.5-apache
-wordpress:beta-7-php8.5
-wordpress:beta-7-php8.4-fpm
-wordpress:beta-7-php8.4-apache
-wordpress:beta-7-php8.4
-wordpress:beta-7-php8.3-fpm
-wordpress:beta-7-php8.3-apache
-wordpress:beta-7-php8.3
 ```
 </details>
 
@@ -1191,6 +1191,12 @@ wordpress:beta-7-php8.3
 
 ```sh
 postgres:latest
+postgres:15.20-alpine3.24
+postgres:15.20-alpine3.23
+postgres:15.20-alpine
+postgres:15-alpine3.24
+postgres:15-alpine3.23
+postgres:15-alpine
 postgres:15
 postgres:16.16-trixie
 postgres:16.16
@@ -1252,12 +1258,6 @@ postgres:18-alpine3.24
 postgres:18-alpine
 postgres:19rc2-trixie
 postgres:19rc2
-postgres:15.20-alpine3.24
-postgres:15.20-alpine3.23
-postgres:15.20-alpine
-postgres:15-alpine3.24
-postgres:15-alpine3.23
-postgres:15-alpine
 postgres:19rc2-bookworm
 postgres:19rc2-alpine3.24
 postgres:19rc2-alpine3.23
@@ -1661,6 +1661,34 @@ rails:4.2.1
 
 ```sh
 ruby:latest
+ruby:3.4.13-alpine3.24
+ruby:3.4.13-alpine
+ruby:3.4-alpine3.24
+ruby:3.4-alpine
+ruby:3-alpine3.24
+ruby:3-alpine
+ruby:alpine3.23
+ruby:4.0.10-alpine3.23
+ruby:4.0-alpine3.23
+ruby:4-alpine3.23
+ruby:3.4.13-slim-trixie
+ruby:3.4.13-slim
+ruby:3.4-slim-trixie
+ruby:3.4-slim
+ruby:3.3.14-slim-trixie
+ruby:3.3.14-slim
+ruby:3.3-slim-trixie
+ruby:3.3-slim
+ruby:3-slim-trixie
+ruby:3-slim
+ruby:slim-trixie
+ruby:slim
+ruby:4.0.10-slim-trixie
+ruby:4.0.10-slim
+ruby:4.0-slim-trixie
+ruby:4.0-slim
+ruby:4-slim-trixie
+ruby:4-slim
 ruby:4.1.0-preview1-slim-trixie
 ruby:4.1.0-preview1-slim
 ruby:4.1-rc-slim-trixie
@@ -1697,35 +1725,17 @@ ruby:3.3
 ruby:3-trixie
 ruby:3-bookworm
 ruby:3
-ruby:slim-trixie
 ruby:slim-bookworm
-ruby:slim
 ruby:4.1.0-preview1-slim-bookworm
 ruby:4.1-rc-slim-bookworm
-ruby:4.0.10-slim-trixie
 ruby:4.0.10-slim-bookworm
-ruby:4.0.10-slim
-ruby:4.0-slim-trixie
 ruby:4.0-slim-bookworm
-ruby:4.0-slim
-ruby:4-slim-trixie
 ruby:4-slim-bookworm
-ruby:4-slim
-ruby:3.4.13-slim-trixie
 ruby:3.4.13-slim-bookworm
-ruby:3.4.13-slim
-ruby:3.4-slim-trixie
 ruby:3.4-slim-bookworm
-ruby:3.4-slim
-ruby:3.3.14-slim-trixie
 ruby:3.3.14-slim-bookworm
-ruby:3.3.14-slim
-ruby:3.3-slim-trixie
 ruby:3.3-slim-bookworm
-ruby:3.3-slim
-ruby:3-slim-trixie
 ruby:3-slim-bookworm
-ruby:3-slim
 ruby:3.3.14-alpine3.23
 ruby:3.3-alpine3.23
 ruby:3.3.14-alpine3.24
@@ -1743,16 +1753,6 @@ ruby:4.0-alpine3.24
 ruby:4.0-alpine
 ruby:4-alpine3.24
 ruby:4-alpine
-ruby:3.4.13-alpine3.24
-ruby:3.4.13-alpine
-ruby:3.4-alpine3.24
-ruby:3.4-alpine
-ruby:3-alpine3.24
-ruby:3-alpine
-ruby:4.0.10-alpine3.23
-ruby:4.0-alpine3.23
-ruby:4-alpine3.23
-ruby:alpine3.23
 ruby:4.0.9-alpine3.24
 ruby:4.0.9-alpine
 ruby:3.4.12-trixie
@@ -2371,6 +2371,12 @@ jenkins:1.570
 
 ```sh
 golang:latest
+golang:tip-alpine3.24
+golang:tip-alpine3.23
+golang:tip-alpine
+golang:tip-20261122-alpine3.24
+golang:tip-20261122-alpine3.23
+golang:tip-20261122-alpine
 golang:trixie
 golang:tip-trixie
 golang:tip-bookworm
@@ -2394,12 +2400,6 @@ golang:1.26
 golang:1-trixie
 golang:1-bookworm
 golang:1
-golang:tip-alpine3.24
-golang:tip-alpine3.23
-golang:tip-alpine
-golang:tip-20261122-alpine3.24
-golang:tip-20261122-alpine3.23
-golang:tip-20261122-alpine
 golang:tip-20261115-trixie
 golang:tip-20261115-alpine3.24
 golang:tip-20261115-alpine3.23
@@ -2697,6 +2697,22 @@ clojure:temurin-17-tools-deps-bookworm
 <summary> php </summary>
 
 ```sh
+php:nts-alpine3.23
+php:8.6.0-nts-alpine3.23
+php:8.6-nts-alpine3.23
+php:8-nts-alpine3.23
+php:8.3.37-zts-alpine3.23
+php:8.3-zts-alpine3.23
+php:8.2.36-zts-alpine3.23
+php:8.2.36-fpm-alpine3.24
+php:8.2.36-fpm-alpine
+php:8.2-zts-alpine3.23
+php:8.2-fpm-alpine3.24
+php:8.2-fpm-alpine
+php:8.5.13-cli-alpine3.23
+php:8.5.13-alpine3.23
+php:8.5-cli-alpine3.23
+php:8.5-alpine3.23
 php:8.2.36-fpm-trixie
 php:8.2.36-fpm
 php:8.2.36-apache-trixie
@@ -2742,7 +2758,6 @@ php:zts
 php:nts-trixie
 php:nts-bookworm
 php:nts-alpine3.24
-php:nts-alpine3.23
 php:nts-alpine
 php:nts
 php:8.6.0-zts-trixie
@@ -2754,7 +2769,6 @@ php:8.6.0-zts
 php:8.6.0-nts-trixie
 php:8.6.0-nts-bookworm
 php:8.6.0-nts-alpine3.24
-php:8.6.0-nts-alpine3.23
 php:8.6.0-nts-alpine
 php:8.6.0-nts
 php:8.6-zts-trixie
@@ -2766,7 +2780,6 @@ php:8.6-zts
 php:8.6-nts-trixie
 php:8.6-nts-bookworm
 php:8.6-nts-alpine3.24
-php:8.6-nts-alpine3.23
 php:8.6-nts-alpine
 php:8.6-nts
 php:8.5.13-zts-trixie
@@ -2784,19 +2797,6 @@ php:8.4-cli-trixie
 php:8.4-cli
 php:8.4-apache-trixie
 php:8.4-apache
-php:8.4
-php:8-zts-trixie
-php:8-zts-bookworm
-php:8-zts-alpine3.24
-php:8-zts-alpine3.23
-php:8-zts-alpine
-php:8-zts
-php:8-nts-trixie
-php:8-nts-bookworm
-php:8-nts-alpine3.24
-php:8-nts-alpine3.23
-php:8-nts-alpine
-php:8-nts
 ```
 </details>
 
@@ -3076,6 +3076,16 @@ php-zendserver:7.0-php5.5
 <summary> tomcat </summary>
 
 ```sh
+tomcat:jdk21-temurin-noble
+tomcat:9.0.124-jdk21-temurin-noble
+tomcat:9.0-jdk21-temurin-noble
+tomcat:9-jdk21-temurin-noble
+tomcat:11.0.29-jdk21-temurin-noble
+tomcat:11.0-jdk21-temurin-noble
+tomcat:11-jdk21-temurin-noble
+tomcat:10.1.62-jdk21-temurin-noble
+tomcat:10.1-jdk21-temurin-noble
+tomcat:10-jdk21-temurin-noble
 tomcat:jre25-temurin-resolute
 tomcat:jre25-temurin-noble
 tomcat:jre25-temurin-jammy
@@ -3166,16 +3176,6 @@ tomcat:11.0-jre21
 tomcat:11.0-jre17-temurin-resolute
 tomcat:11.0-jre17-temurin-noble
 tomcat:11.0-jre17-temurin-jammy
-tomcat:11.0-jre17-temurin
-tomcat:11.0-jre17
-tomcat:11-jre25-temurin-resolute
-tomcat:11-jre25-temurin-noble
-tomcat:11-jre25-temurin-jammy
-tomcat:11-jre25-temurin
-tomcat:11-jre25
-tomcat:11-jre21-temurin-resolute
-tomcat:11-jre21-temurin-noble
-tomcat:11-jre21-temurin-jammy
 ```
 </details>
 
@@ -7143,6 +7143,8 @@ joomla:6-php8.4
 
 ```sh
 redmine:latest
+redmine:6.0.12-alpine3.23
+redmine:6.0-alpine3.23
 redmine:6.1.6-alpine3.23
 redmine:6.1-alpine3.23
 redmine:6.0.12-alpine3.24
@@ -7192,8 +7194,6 @@ redmine:6.1.6-alpine3.24
 redmine:6.1.6-alpine
 redmine:6.1-alpine3.24
 redmine:6.1-alpine
-redmine:6.0.12-alpine3.23
-redmine:6.0-alpine3.23
 redmine:6-alpine3.24
 redmine:6-alpine
 redmine:7.0.2-trixie
@@ -7470,11 +7470,6 @@ rocket.chat:7.9.3
 
 ```sh
 docker:latest
-docker:cli
-docker:29.10.1-cli-alpine3.24
-docker:29.10.1-cli
-docker:29.10-cli
-docker:29-cli
 docker:dind
 docker:29.10.1-dind-alpine3.24
 docker:29.10.1-dind
@@ -7484,6 +7479,11 @@ docker:29.10-dind
 docker:29.10
 docker:29-dind
 docker:29
+docker:cli
+docker:29.10.1-cli-alpine3.24
+docker:29.10.1-cli
+docker:29.10-cli
+docker:29-cli
 docker:dind-rootless
 docker:29.10.1-dind-rootless
 docker:29.10-dind-rootless
