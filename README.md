@@ -1,5 +1,5 @@
 # Lista de imagenes docker con sus tags
-Actualizado: Sun Dec 27 11:27:19 UTC 2026
+Actualizado: Mon Dec 28 13:42:25 UTC 2026
 ## centos
 <details>
 <summary> centos </summary>
@@ -1664,40 +1664,40 @@ rails:4.2.1
 
 ```sh
 ruby:latest
-ruby:trixie
-ruby:slim-trixie
-ruby:slim-bookworm
-ruby:slim
-ruby:bookworm
-ruby:alpine3.25
 ruby:alpine3.24
-ruby:alpine
-ruby:4.1.0-trixie
-ruby:4.1.0-slim-trixie
-ruby:4.1.0-slim-bookworm
-ruby:4.1.0-slim
-ruby:4.1.0-bookworm
-ruby:4.1.0-alpine3.25
 ruby:4.1.0-alpine3.24
+ruby:4.1-alpine3.24
+ruby:4-alpine3.24
+ruby:slim-trixie
+ruby:slim
+ruby:alpine3.25
+ruby:alpine
+ruby:4.1.0-slim-trixie
+ruby:4.1.0-slim
+ruby:4.1.0-alpine3.25
 ruby:4.1.0-alpine
+ruby:4.1-slim-trixie
+ruby:4.1-slim
+ruby:4.1-alpine3.25
+ruby:4.1-alpine
+ruby:4-slim-trixie
+ruby:4-slim
+ruby:4-alpine3.25
+ruby:4-alpine
+ruby:trixie
+ruby:slim-bookworm
+ruby:bookworm
+ruby:4.1.0-trixie
+ruby:4.1.0-slim-bookworm
+ruby:4.1.0-bookworm
 ruby:4.1.0
 ruby:4.1-trixie
-ruby:4.1-slim-trixie
 ruby:4.1-slim-bookworm
-ruby:4.1-slim
 ruby:4.1-bookworm
-ruby:4.1-alpine3.25
-ruby:4.1-alpine3.24
-ruby:4.1-alpine
 ruby:4.1
 ruby:4-trixie
-ruby:4-slim-trixie
 ruby:4-slim-bookworm
-ruby:4-slim
 ruby:4-bookworm
-ruby:4-alpine3.25
-ruby:4-alpine3.24
-ruby:4-alpine
 ruby:4
 ruby:3.4.13-slim-trixie
 ruby:3.4.13-slim
@@ -1910,6 +1910,16 @@ ubuntu-debootstrap:10.04.4
 
 ```sh
 perl:latest
+perl:devel-forky
+perl:5.45.6-forky
+perl:5.45-forky
+perl:5.40.5-slim-threaded-trixie
+perl:5.40.5-slim-threaded
+perl:5.40-slim-threaded-trixie
+perl:5.40-slim-threaded
+perl:devel-threaded-forky
+perl:5.45.6-threaded-forky
+perl:5.45-threaded-forky
 perl:devel-slim-threaded-forky
 perl:5.45.6-slim-threaded-forky
 perl:5.45-slim-threaded-forky
@@ -1961,28 +1971,22 @@ perl:5.44-slim-threaded
 perl:5-slim-threaded-trixie
 perl:5-slim-threaded
 perl:devel-threaded-trixie
-perl:devel-threaded-forky
 perl:devel-threaded-bookworm
 perl:devel-threaded
 perl:devel-slim-threaded-bookworm
 perl:devel-slim-bookworm
-perl:devel-forky
 perl:devel-bookworm
 perl:5.45.6-threaded-trixie
-perl:5.45.6-threaded-forky
 perl:5.45.6-threaded-bookworm
 perl:5.45.6-threaded
 perl:5.45.6-slim-threaded-bookworm
 perl:5.45.6-slim-bookworm
-perl:5.45.6-forky
 perl:5.45.6-bookworm
 perl:5.45-threaded-trixie
-perl:5.45-threaded-forky
 perl:5.45-threaded-bookworm
 perl:5.45-threaded
 perl:5.45-slim-threaded-bookworm
 perl:5.45-slim-bookworm
-perl:5.45-forky
 perl:5.45-bookworm
 perl:trixie
 perl:threaded-trixie
@@ -2005,10 +2009,6 @@ perl:5.45.6-trixie
 perl:5.45.6
 perl:5.45-trixie
 perl:5.45
-perl:5.44.0-trixie
-perl:5.44.0-threaded-trixie
-perl:5.44.0-threaded-bookworm
-perl:5.44.0-threaded
 ```
 </details>
 
@@ -2147,6 +2147,12 @@ hylang:python3.12-bookworm
 
 ```sh
 gcc:latest
+gcc:12.5.0-bookworm
+gcc:12.5.0
+gcc:12.5-bookworm
+gcc:12.5
+gcc:12-bookworm
+gcc:12
 gcc:trixie
 gcc:16.2.0-trixie
 gcc:16.2.0
@@ -2160,12 +2166,6 @@ gcc:13.5-bookworm
 gcc:13.5
 gcc:13-bookworm
 gcc:13
-gcc:12.5.0-bookworm
-gcc:12.5.0
-gcc:12.5-bookworm
-gcc:12.5
-gcc:12-bookworm
-gcc:12
 gcc:15.3.0-trixie
 gcc:15.3.0
 gcc:15.3-trixie
@@ -3079,6 +3079,14 @@ php-zendserver:7.0-php5.5
 <summary> tomcat </summary>
 
 ```sh
+tomcat:jre25-temurin-noble
+tomcat:jre21-temurin-noble
+tomcat:11.0.30-jre25-temurin-noble
+tomcat:11.0.30-jre21-temurin-noble
+tomcat:11.0-jre25-temurin-noble
+tomcat:11.0-jre21-temurin-noble
+tomcat:11-jre25-temurin-noble
+tomcat:11-jre21-temurin-noble
 tomcat:jdk25-temurin-noble
 tomcat:jdk21-temurin-noble
 tomcat:11.0.30-jdk25-temurin-noble
@@ -3131,9 +3139,7 @@ tomcat:11-jdk17-temurin-noble
 tomcat:10.1.63-jdk25-temurin-noble
 tomcat:10.1-jdk25-temurin-noble
 tomcat:10-jdk25-temurin-noble
-tomcat:jre25-temurin-noble
 tomcat:jre25-temurin-jammy
-tomcat:jre21-temurin-noble
 tomcat:jre21-temurin-jammy
 tomcat:jre17-temurin-jammy
 tomcat:9.0.125-jre8-temurin-noble
@@ -3173,12 +3179,6 @@ tomcat:9-jre11-temurin-noble
 tomcat:9-jre11-temurin-jammy
 tomcat:9-jdk8-temurin-noble
 tomcat:9-jdk8-temurin-jammy
-tomcat:9-jdk25-temurin-jammy
-tomcat:9-jdk21-temurin-jammy
-tomcat:9-jdk17-temurin-jammy
-tomcat:9-jdk11-temurin-noble
-tomcat:9-jdk11-temurin-jammy
-tomcat:11.0.30-jre25-temurin-noble
 ```
 </details>
 
@@ -3812,6 +3812,16 @@ r-base:3.1.3
 
 ```sh
 mariadb:latest
+mariadb:10.11.20-ubi9
+mariadb:10.11.20-ubi
+mariadb:10.11-ubi9
+mariadb:10.11-ubi
+mariadb:10-ubi9
+mariadb:10-ubi
+mariadb:11.4.14-ubi9
+mariadb:11.4.14-ubi
+mariadb:11.4-ubi9
+mariadb:11.4-ubi
 mariadb:lts-ubi10
 mariadb:lts-ubi
 mariadb:12.3.4-ubi10
@@ -3830,16 +3840,6 @@ mariadb:11.8-ubi9
 mariadb:11.8-ubi
 mariadb:11-ubi9
 mariadb:11-ubi
-mariadb:10.11.20-ubi9
-mariadb:10.11.20-ubi
-mariadb:10.11-ubi9
-mariadb:10.11-ubi
-mariadb:10-ubi9
-mariadb:10-ubi
-mariadb:11.4.14-ubi9
-mariadb:11.4.14-ubi
-mariadb:11.4-ubi9
-mariadb:11.4-ubi
 mariadb:lts-noble
 mariadb:lts
 mariadb:12.3.4-noble
