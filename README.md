@@ -1,5 +1,5 @@
 # Lista de imagenes docker con sus tags
-Actualizado: Tue Dec 29 13:05:33 UTC 2026
+Actualizado: Wed Dec 30 12:18:12 UTC 2026
 ## centos
 <details>
 <summary> centos </summary>
@@ -2147,12 +2147,6 @@ hylang:python3.12-bookworm
 
 ```sh
 gcc:latest
-gcc:12.5.0-bookworm
-gcc:12.5.0
-gcc:12.5-bookworm
-gcc:12.5
-gcc:12-bookworm
-gcc:12
 gcc:trixie
 gcc:16.2.0-trixie
 gcc:16.2.0
@@ -2160,6 +2154,12 @@ gcc:16.2-trixie
 gcc:16.2
 gcc:16-trixie
 gcc:16
+gcc:12.5.0-bookworm
+gcc:12.5.0
+gcc:12.5-bookworm
+gcc:12.5
+gcc:12-bookworm
+gcc:12
 gcc:13.5.0-bookworm
 gcc:13.5.0
 gcc:13.5-bookworm
