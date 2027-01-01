@@ -1,5 +1,5 @@
 # Lista de imagenes docker con sus tags
-Actualizado: Thu Dec 31 12:43:57 UTC 2026
+Actualizado: Fri Jan  1 13:13:19 UTC 2027
 ## centos
 <details>
 <summary> centos </summary>
@@ -2147,6 +2147,12 @@ hylang:python3.12-bookworm
 
 ```sh
 gcc:latest
+gcc:13.5.0-bookworm
+gcc:13.5.0
+gcc:13.5-bookworm
+gcc:13.5
+gcc:13-bookworm
+gcc:13
 gcc:trixie
 gcc:16.2.0-trixie
 gcc:16.2.0
@@ -2160,12 +2166,6 @@ gcc:12.5-bookworm
 gcc:12.5
 gcc:12-bookworm
 gcc:12
-gcc:13.5.0-bookworm
-gcc:13.5.0
-gcc:13.5-bookworm
-gcc:13.5
-gcc:13-bookworm
-gcc:13
 gcc:15.3.0-trixie
 gcc:15.3.0
 gcc:15.3-trixie
@@ -3812,6 +3812,18 @@ r-base:3.1.3
 
 ```sh
 mariadb:latest
+mariadb:11.8.10-ubi9
+mariadb:11.8.10-ubi
+mariadb:11.8-ubi9
+mariadb:11.8-ubi
+mariadb:11-ubi9
+mariadb:11-ubi
+mariadb:10.11.20-ubi9
+mariadb:10.11.20-ubi
+mariadb:10.11-ubi9
+mariadb:10.11-ubi
+mariadb:10-ubi9
+mariadb:10-ubi
 mariadb:lts-ubi10
 mariadb:lts-ubi
 mariadb:13.2.1-ubi10-rc
@@ -3834,18 +3846,6 @@ mariadb:13.1-ubi10
 mariadb:13.1-ubi
 mariadb:13-ubi10
 mariadb:13-ubi
-mariadb:11.8.10-ubi9
-mariadb:11.8.10-ubi
-mariadb:11.8-ubi9
-mariadb:11.8-ubi
-mariadb:11-ubi9
-mariadb:11-ubi
-mariadb:10.11.20-ubi9
-mariadb:10.11.20-ubi
-mariadb:10.11-ubi9
-mariadb:10.11-ubi
-mariadb:10-ubi9
-mariadb:10-ubi
 mariadb:lts-noble
 mariadb:lts
 mariadb:12.3.4-noble
