@@ -1,5 +1,5 @@
 # Lista de imagenes docker con sus tags
-Actualizado: Fri Jan  1 13:13:19 UTC 2027
+Actualizado: Sat Jan  2 11:46:19 UTC 2027
 ## centos
 <details>
 <summary> centos </summary>
@@ -867,6 +867,12 @@ nginx:mainline-alpine-otel
 
 ```sh
 node:latest
+node:27.0.0-alpha.0.6.0-trixie-slim
+node:27.0.0-alpha.0.6.0-trixie
+node:27.0.0-alpha.0.6.0-bookworm-slim
+node:27.0.0-alpha.0.6.0-bookworm
+node:27.0.0-alpha.0.6.0-alpine3.25
+node:27.0.0-alpha.0.6.0-alpine3.24
 node:27.0.0-alpha.0.5.0-trixie-slim
 node:27.0.0-alpha.0.5.0-trixie
 node:27.0.0-alpha.0.5.0-bookworm-slim
@@ -960,12 +966,6 @@ node:24-slim
 node:24-bookworm-slim
 node:22.24.0-trixie-slim
 node:22.24.0-slim
-node:22.24.0-bookworm-slim
-node:22.24-trixie-slim
-node:22.24-slim
-node:22.24-bookworm-slim
-node:22-trixie-slim
-node:22-slim
 ```
 </details>
 
@@ -3812,30 +3812,30 @@ r-base:3.1.3
 
 ```sh
 mariadb:latest
-mariadb:11.8.10-ubi9
-mariadb:11.8.10-ubi
-mariadb:11.8-ubi9
-mariadb:11.8-ubi
-mariadb:11-ubi9
-mariadb:11-ubi
-mariadb:10.11.20-ubi9
-mariadb:10.11.20-ubi
-mariadb:10.11-ubi9
-mariadb:10.11-ubi
-mariadb:10-ubi9
-mariadb:10-ubi
 mariadb:lts-ubi10
 mariadb:lts-ubi
-mariadb:13.2.1-ubi10-rc
-mariadb:13.2.1-ubi-rc
-mariadb:13.2-ubi10-rc
-mariadb:13.2-ubi-rc
 mariadb:12.3.4-ubi10
 mariadb:12.3.4-ubi
 mariadb:12.3-ubi10
 mariadb:12.3-ubi
 mariadb:12-ubi10
 mariadb:12-ubi
+mariadb:10.11.20-ubi9
+mariadb:10.11.20-ubi
+mariadb:10.11-ubi9
+mariadb:10.11-ubi
+mariadb:10-ubi9
+mariadb:10-ubi
+mariadb:11.8.10-ubi9
+mariadb:11.8.10-ubi
+mariadb:11.8-ubi9
+mariadb:11.8-ubi
+mariadb:11-ubi9
+mariadb:11-ubi
+mariadb:13.2.1-ubi10-rc
+mariadb:13.2.1-ubi-rc
+mariadb:13.2-ubi10-rc
+mariadb:13.2-ubi-rc
 mariadb:11.4.14-ubi9
 mariadb:11.4.14-ubi
 mariadb:11.4-ubi9
